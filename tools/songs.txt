@@ -1,0 +1,431 @@
+# pack|year|title|artist  (the source list; tools/songs.py looks each one up on Deezer and writes app/src/main/assets/songs.txt)
+# The year is that of the original release: it puts the song in a decade. Keep it even when Deezer only has a remaster.
+pop|1968|Hey Jude|The Beatles
+pop|1966|Yellow Submarine|The Beatles
+pop|1970|Let It Be|The Beatles
+pop|1965|Yesterday|The Beatles
+pop|1963|Twist and Shout|The Beatles
+pop|1976|Dancing Queen|ABBA
+pop|1975|Mamma Mia|ABBA
+pop|1974|Waterloo|ABBA
+pop|1979|Gimme! Gimme! Gimme!|ABBA
+pop|1977|Stayin' Alive|Bee Gees
+pop|1971|Imagine|John Lennon
+pop|1969|My Way|Frank Sinatra
+pop|1961|Can't Help Falling in Love|Elvis Presley
+pop|1957|Jailhouse Rock|Elvis Presley
+pop|1956|Love Me Tender|Elvis Presley
+pop|1978|I Will Survive|Gloria Gaynor
+pop|1978|Y.M.C.A.|Village People
+pop|1964|The Sound of Silence|Simon & Garfunkel
+pop|1968|Mrs. Robinson|Simon & Garfunkel
+pop|1967|What a Wonderful World|Louis Armstrong
+pop|1961|Stand by Me|Ben E. King
+pop|1967|Respect|Aretha Franklin
+pop|1965|I Got You (I Feel Good)|James Brown
+pop|1969|Sweet Caroline|Neil Diamond
+pop|1969|Space Oddity|David Bowie
+pop|1970|Your Song|Elton John
+pop|1972|Rocket Man|Elton John
+pop|1976|Daddy Cool|Boney M.
+pop|1978|Rivers of Babylon|Boney M.
+pop|1978|September|Earth, Wind & Fire
+pop|1972|Superstition|Stevie Wonder
+pop|1984|I Just Called to Say I Love You|Stevie Wonder
+pop|1974|No Woman, No Cry|Bob Marley
+pop|1977|Three Little Birds|Bob Marley
+pop|1963|Blowin' in the Wind|Bob Dylan
+pop|1961|Hit the Road Jack|Ray Charles
+pop|1965|Unchained Melody|The Righteous Brothers
+pop|1964|Oh, Pretty Woman|Roy Orbison
+pop|1973|Killing Me Softly with His Song|Roberta Flack
+pop|1961|Let's Twist Again|Chubby Checker
+pop|1954|Rock Around the Clock|Bill Haley
+pop|1982|Billie Jean|Michael Jackson
+pop|1982|Thriller|Michael Jackson
+pop|1982|Beat It|Michael Jackson
+pop|1984|Like a Virgin|Madonna
+pop|1986|La Isla Bonita|Madonna
+pop|1985|Take On Me|a-ha
+pop|1983|Girls Just Want to Have Fun|Cyndi Lauper
+pop|1984|Wake Me Up Before You Go-Go|Wham!
+pop|1984|Last Christmas|Wham!
+pop|1984|Careless Whisper|George Michael
+pop|1983|Sweet Dreams (Are Made of This)|Eurythmics
+pop|1983|Every Breath You Take|The Police
+pop|1987|I Wanna Dance with Somebody|Whitney Houston
+pop|1992|I Will Always Love You|Whitney Houston
+pop|1987|Never Gonna Give You Up|Rick Astley
+pop|1982|Africa|Toto
+pop|1983|Total Eclipse of the Heart|Bonnie Tyler
+pop|1996|Wannabe|Spice Girls
+pop|1998|...Baby One More Time|Britney Spears
+pop|1999|I Want It That Way|Backstreet Boys
+pop|1997|Everybody (Backstreet's Back)|Backstreet Boys
+pop|1997|Barbie Girl|Aqua
+pop|1993|What Is Love|Haddaway
+pop|1992|Rhythm Is a Dancer|Snap!
+pop|1993|The Rhythm of the Night|Corona
+pop|1998|Blue (Da Ba Dee)|Eiffel 65
+pop|1998|Believe|Cher
+pop|1997|Torn|Natalie Imbruglia
+pop|1999|Mambo No. 5|Lou Bega
+pop|1994|All I Want for Christmas Is You|Mariah Carey
+pop|1990|Ice Ice Baby|Vanilla Ice
+pop|1990|U Can't Touch This|MC Hammer
+pop|1983|Karma Chameleon|Culture Club
+pop|1981|Tainted Love|Soft Cell
+pop|1990|Enjoy the Silence|Depeche Mode
+pop|1984|Forever Young|Alphaville
+pop|1996|Freed from Desire|Gala
+pop|1994|Scatman (Ski-Ba-Bop-Ba-Dop-Bop)|Scatman John
+pop|1996|Coco Jamboo|Mr. President
+pop|1994|Saturday Night|Whigfield
+pop|1995|Don't Speak|No Doubt
+pop|1983|Uptown Girl|Billy Joel
+pop|1985|Walking on Sunshine|Katrina & The Waves
+pop|2003|Crazy in Love|Beyoncé
+pop|2008|Single Ladies (Put a Ring on It)|Beyoncé
+pop|2003|Toxic|Britney Spears
+pop|2000|Oops!... I Did It Again|Britney Spears
+pop|2001|Can't Get You Out of My Head|Kylie Minogue
+pop|2007|Umbrella|Rihanna
+pop|2012|Diamonds|Rihanna
+pop|2008|Poker Face|Lady Gaga
+pop|2009|Bad Romance|Lady Gaga
+pop|2010|Rolling in the Deep|Adele
+pop|2011|Someone Like You|Adele
+pop|2015|Hello|Adele
+pop|2010|Firework|Katy Perry
+pop|2013|Roar|Katy Perry
+pop|2008|I Kissed a Girl|Katy Perry
+pop|2008|Hot N Cold|Katy Perry
+pop|2013|Happy|Pharrell Williams
+pop|2013|Get Lucky|Daft Punk
+pop|2014|Uptown Funk|Mark Ronson
+pop|2017|Shape of You|Ed Sheeran
+pop|2017|Perfect|Ed Sheeran
+pop|2014|Thinking Out Loud|Ed Sheeran
+pop|2014|Shake It Off|Taylor Swift
+pop|2014|Blank Space|Taylor Swift
+pop|2022|Anti-Hero|Taylor Swift
+pop|2019|bad guy|Billie Eilish
+pop|2019|Blinding Lights|The Weeknd
+pop|2019|Dance Monkey|Tones and I
+pop|2020|Levitating|Dua Lipa
+pop|2019|Don't Start Now|Dua Lipa
+pop|2022|As It Was|Harry Styles
+pop|2019|Watermelon Sugar|Harry Styles
+pop|2023|Flowers|Miley Cyrus
+pop|2013|Wrecking Ball|Miley Cyrus
+pop|2011|Call Me Maybe|Carly Rae Jepsen
+pop|2012|Gangnam Style|PSY
+pop|2011|Somebody That I Used to Know|Gotye
+pop|2003|Hey Ya!|OutKast
+pop|2006|Crazy|Gnarls Barkley
+pop|2009|I Gotta Feeling|Black Eyed Peas
+pop|2003|Where Is the Love?|Black Eyed Peas
+pop|2011|Moves Like Jagger|Maroon 5
+pop|2011|Titanium|David Guetta
+pop|2013|Wake Me Up|Avicii
+pop|2013|Counting Stars|OneRepublic
+pop|2012|Radioactive|Imagine Dragons
+pop|2017|Believer|Imagine Dragons
+pop|2014|Stay with Me|Sam Smith
+pop|2014|Chandelier|Sia
+pop|2016|Cheap Thrills|Sia
+pop|2017|Havana|Camila Cabello
+pop|2019|Old Town Road|Lil Nas X
+pop|2002|Lose Yourself|Eminem
+pop|2003|In da Club|50 Cent
+pop|2004|Yeah!|Usher
+pop|2002|Complicated|Avril Lavigne
+pop|2002|Sk8er Boi|Avril Lavigne
+pop|2005|Hung Up|Madonna
+pop|2006|Rehab|Amy Winehouse
+pop|2007|Valerie|Mark Ronson
+pop|2005|Fix You|Coldplay
+pop|2006|Chasing Cars|Snow Patrol
+pop|2013|All of Me|John Legend
+pop|2010|Baby|Justin Bieber
+pop|2015|Sorry|Justin Bieber
+pop|2016|Can't Stop the Feeling!|Justin Timberlake
+pop|2002|Cry Me a River|Justin Timberlake
+pop|2024|Espresso|Sabrina Carpenter
+pop|2018|Shallow|Lady Gaga
+pop|2007|Bleeding Love|Leona Lewis
+pop|2020|Dynamite|BTS
+rock|1965|(I Can't Get No) Satisfaction|The Rolling Stones
+rock|1966|Paint It, Black|The Rolling Stones
+rock|1976|Hotel California|Eagles
+rock|1975|Bohemian Rhapsody|Queen
+rock|1977|We Will Rock You|Queen
+rock|1977|We Are the Champions|Queen
+rock|1980|Another One Bites the Dust|Queen
+rock|1978|Don't Stop Me Now|Queen
+rock|1982|Eye of the Tiger|Survivor
+rock|1986|The Final Countdown|Europe
+rock|1986|Livin' on a Prayer|Bon Jovi
+rock|2000|It's My Life|Bon Jovi
+rock|1981|Don't Stop Believin'|Journey
+rock|1995|Wonderwall|Oasis
+rock|1994|Zombie|The Cranberries
+rock|1991|Losing My Religion|R.E.M.
+rock|1987|With or Without You|U2
+rock|1983|Sunday Bloody Sunday|U2
+rock|1972|Smoke on the Water|Deep Purple
+rock|1971|Stairway to Heaven|Led Zeppelin
+rock|1969|Whole Lotta Love|Led Zeppelin
+rock|1979|Highway to Hell|AC/DC
+rock|1980|Back in Black|AC/DC
+rock|1990|Thunderstruck|AC/DC
+rock|1987|Sweet Child O' Mine|Guns N' Roses
+rock|1987|Paradise City|Guns N' Roses
+rock|1991|November Rain|Guns N' Roses
+rock|1990|Knockin' on Heaven's Door|Guns N' Roses
+rock|1991|Smells Like Teen Spirit|Nirvana
+rock|1991|Come As You Are|Nirvana
+rock|1991|Enter Sandman|Metallica
+rock|1991|Nothing Else Matters|Metallica
+rock|2003|Seven Nation Army|The White Stripes
+rock|1968|Born to Be Wild|Steppenwolf
+rock|1974|Sweet Home Alabama|Lynyrd Skynyrd
+rock|1985|Money for Nothing|Dire Straits
+rock|1978|Sultans of Swing|Dire Straits
+rock|1990|Wind of Change|Scorpions
+rock|1981|I Love Rock 'N Roll|Joan Jett
+rock|1982|Should I Stay or Should I Go|The Clash
+rock|1997|Song 2|Blur
+rock|1992|Creep|Radiohead
+rock|1991|Under the Bridge|Red Hot Chili Peppers
+rock|1999|Californication|Red Hot Chili Peppers
+rock|1994|Basket Case|Green Day
+rock|2004|Boulevard of Broken Dreams|Green Day
+rock|2000|In the End|Linkin Park
+rock|2003|Numb|Linkin Park
+rock|2003|Mr. Brightside|The Killers
+rock|2004|Take Me Out|Franz Ferdinand
+rock|2003|Bring Me to Life|Evanescence
+rock|1984|Jump|Van Halen
+rock|1998|I Don't Want to Miss a Thing|Aerosmith
+rock|1984|Born in the U.S.A.|Bruce Springsteen
+rock|1975|Wish You Were Here|Pink Floyd
+rock|1979|Another Brick in the Wall, Pt. 2|Pink Floyd
+rock|1970|Paranoid|Black Sabbath
+rock|1967|Light My Fire|The Doors
+rock|1970|Have You Ever Seen the Rain|Creedence Clearwater Revival
+rock|2008|Viva la Vida|Coldplay
+rock|2000|Yellow|Coldplay
+rock|2008|Sex on Fire|Kings of Leon
+rock|1964|You Really Got Me|The Kinks
+pt|1986|A Minha Casinha|Xutos & Pontapés
+pt|1987|Não Sou o Único|Xutos & Pontapés
+pt|1987|Contentores|Xutos & Pontapés
+pt|1985|Homem do Leme|Xutos & Pontapés
+pt|1987|Circo de Feras|Xutos & Pontapés
+pt|1988|À Minha Maneira|Xutos & Pontapés
+pt|1980|Chico Fininho|Rui Veloso
+pt|1986|Porto Sentido|Rui Veloso
+pt|1990|Não Há Estrelas no Céu|Rui Veloso
+pt|1990|Anel de Rubi|Rui Veloso
+pt|1986|Porto Côvo|Rui Veloso
+pt|1980|Cavalos de Corrida|UHF
+pt|1981|Rua do Carmo|UHF
+pt|1985|Dunas|GNR
+pt|1986|Efectivamente|GNR
+pt|1992|Pronúncia do Norte|GNR
+pt|1987|Sete Mares|Sétima Legião
+pt|1981|Chiclete|Táxi
+pt|1982|Amor|Heróis do Mar
+pt|1983|Paixão|Heróis do Mar
+pt|2001|Ó Gente da Minha Terra|Mariza
+pt|2001|Chuva|Mariza
+pt|1953|Uma Casa Portuguesa|Amália Rodrigues
+pt|1962|Estranha Forma de Vida|Amália Rodrigues
+pt|1972|Cheira Bem, Cheira a Lisboa|Amália Rodrigues
+pt|1971|Grândola, Vila Morena|José Afonso
+pt|1974|E Depois do Adeus|Paulo de Carvalho
+pt|2017|Amar pelos Dois|Salvador Sobral
+pt|1989|Conquistador|Da Vinci
+pt|1981|Playback|Carlos Paião
+pt|1981|Pó de Arroz|Carlos Paião
+pt|1984|Cinderela|Carlos Paião
+pt|2000|A Garagem da Vizinha|Quim Barreiros
+pt|2004|A Cabritinha|Quim Barreiros
+pt|1986|Bacalhau à Portuguesa|Quim Barreiros
+pt|1997|Haja o Que Houver|Madredeus
+pt|1990|O Pastor|Madredeus
+pt|1993|Canção do Mar|Dulce Pontes
+pt|1999|Ouvi Dizer|Ornatos Violeta
+pt|1994|Loucos de Lisboa|Ala dos Namorados
+pt|1992|Jardins Proibidos|Paulo Gonzo
+pt|1995|Sei-te de Cor|Paulo Gonzo
+pt|2003|Carta|Toranja
+pt|1994|Tudo o Que Eu Te Dou|Pedro Abrunhosa
+pt|1996|Se Eu Fosse um Dia o Teu Olhar|Pedro Abrunhosa
+pt|2013|Para os Braços da Minha Mãe|Pedro Abrunhosa
+pt|1995|Sou Como um Rio|Delfins
+pt|1988|Um Lugar ao Sol|Delfins
+pt|1987|Aquele Inverno|Delfins
+pt|1991|Nasce Selvagem|Resistência
+pt|1996|Não Voltarei a Ser Fiel|Santos e Pecadores
+pt|1982|Bem Bom|Doce
+pt|1980|Amanhã de Manhã|Doce
+pt|1980|Eu Tenho Dois Amores|Marco Paulo
+pt|1991|Maravilhoso Coração|Marco Paulo
+pt|1979|Sobe, Sobe, Balão Sobe|Manuela Bravo
+pt|1983|O Corpo É Que Paga|António Variações
+pt|1984|Canção de Engate|António Variações
+pt|1983|Estou Além|António Variações
+pt|1996|Postal dos Correios|Rio Grande
+pt|1997|Baile de Verão|José Malhoa
+pt|1994|Chamar a Música|Sara Tavares
+pt|1985|Deixa-me Rir|Jorge Palma
+pt|2007|Encosta-te a Mim|Jorge Palma
+pt|1989|Frágil|Jorge Palma
+pt|1975|Menina Estás à Janela|Vitorino
+pt|2019|Telemóveis|Conan Osíris
+pt|2012|Desfado|Ana Moura
+pt|2015|Dia de Folga|Ana Moura
+pt|1997|Problema de Expressão|Clã
+pt|2008|Fado Toninho|Deolinda
+pt|2010|Um Contra o Outro|Deolinda
+pt|2004|Maria Albertina|Humanos
+pt|2004|Muda de Vida|Humanos
+pt|2004|Quero É Viver|Humanos
+pt|2011|Rosa Sangue|Amor Electro
+pt|2011|A Máquina (Acordou)|Amor Electro
+pt|1976|Lisboa Menina e Moça|Carlos do Carmo
+pt|2010|Anda Comigo Ver os Aviões|Os Azeitonas
+pt|2007|Quem És Tu Miúda|Os Azeitonas
+pt|2014|Às Vezes|D.A.M.A
+pt|2014|Balada do Desajeitado|D.A.M.A
+pt|2011|Ai Se Eu Te Pego|Michel Teló
+pt|1962|Garota de Ipanema|Antônio Carlos Jobim
+pt|1966|Mas Que Nada|Sergio Mendes
+pt|1983|Aquarela|Toquinho
+pt|2010|Vem Dançar Kuduro|Lucenzo
+pt|2012|Não Me Toca|Anselmo Ralph
+pt|2012|Primavera|The Gift
+pt|2009|Dá-me um Abraço|Miguel Gameiro
+pt|2010|O Amor É Mágico|Expensive Soul
+pt|1983|Perdidamente|Trovante
+pt|1987|125 Azul|Trovante
+pt|1987|Timor|Trovante
+pt|1993|Feiticeira|Luís Represas
+pt|1989|Lambada|Kaoma
+latin|2017|Despacito|Luis Fonsi
+latin|2014|Bailando|Enrique Iglesias
+latin|1998|Bailamos|Enrique Iglesias
+latin|1958|La Bamba|Ritchie Valens
+latin|2004|La Camisa Negra|Juanes
+latin|2002|A Dios le Pido|Juanes
+latin|2010|Waka Waka (This Time for Africa)|Shakira
+latin|2006|Hips Don't Lie|Shakira
+latin|2001|Whenever, Wherever|Shakira
+latin|2005|La Tortura|Shakira
+latin|2004|Gasolina|Daddy Yankee
+latin|2019|Con Calma|Daddy Yankee
+latin|2010|Danza Kuduro|Don Omar
+latin|1987|Bamboléo|Gipsy Kings
+latin|1989|Volare|Gipsy Kings
+latin|1967|Guantanamera|Celia Cruz
+latin|1998|La Vida Es un Carnaval|Celia Cruz
+latin|1970|Oye Como Va|Santana
+latin|1999|Corazón Espinado|Santana
+latin|2013|Vivir Mi Vida|Marc Anthony
+latin|1998|Suavemente|Elvis Crespo
+latin|2002|Aserejé|Las Ketchup
+latin|2000|La Bomba|King Africa
+latin|1999|Livin' la Vida Loca|Ricky Martin
+latin|1998|La Copa de la Vida|Ricky Martin
+latin|1995|María|Ricky Martin
+latin|1993|Macarena|Los Del Rio
+latin|1973|Eres Tú|Mocedades
+latin|1974|Porque Te Vas|Jeanette
+latin|1983|Vamos a la Playa|Righeira
+latin|1998|Clandestino|Manu Chao
+latin|2001|Me Gustas Tú|Manu Chao
+latin|1997|Chan Chan|Buena Vista Social Club
+latin|1985|Conga|Gloria Estefan
+latin|1986|Hijo de la Luna|Mecano
+latin|1990|Entre Dos Tierras|Héroes del Silencio
+latin|1996|La Flaca|Jarabe de Palo
+latin|2001|Color Esperanza|Diego Torres
+latin|2017|Mi Gente|J Balvin
+latin|2018|Taki Taki|DJ Snake
+latin|2021|Pepas|Farruko
+latin|2017|Súbeme la Radio|Enrique Iglesias
+latin|2017|Felices los 4|Maluma
+latin|2016|Sofia|Alvaro Soler
+latin|2015|El Mismo Sol|Alvaro Soler
+latin|2016|La Bicicleta|Carlos Vives
+latin|2006|Limón y Sal|Julieta Venegas
+latin|1990|Rayando el Sol|Maná
+latin|1991|Bailar Pegados|Sergio Dalma
+latin|1986|A Quién Le Importa|Alaska y Dinarama
+latin|1985|Devuélveme a Mi Chica|Hombres G
+latin|2022|Tití Me Preguntó|Bad Bunny
+latin|2022|Despechá|Rosalía
+latin|1997|Bésame Mucho|Luis Miguel
+latin|1958|Quizás, Quizás, Quizás|Nat King Cole
+latin|1996|El Talismán|Rosana
+latin|1971|Mediterráneo|Joan Manuel Serrat
+latin|1972|Un Beso y una Flor|Nino Bravo
+latin|1972|Libre|Nino Bravo
+latin|1978|Vivir Así Es Morir de Amor|Camilo Sesto
+latin|1973|Y Viva España|Manolo Escobar
+movies|2013|Let It Go|Idina Menzel
+movies|1994|Hakuna Matata|Nathan Lane
+movies|1994|Circle of Life|Carmen Twillie
+movies|1994|Can You Feel the Love Tonight|Elton John
+movies|1989|Under the Sea|Samuel E. Wright
+movies|1992|A Whole New World|Peabo Bryson
+movies|1991|Beauty and the Beast|Céline Dion
+movies|1995|You've Got a Friend in Me|Randy Newman
+movies|1967|The Bare Necessities|Phil Harris
+movies|1964|Supercalifragilisticexpialidocious|Julie Andrews
+movies|1965|Do-Re-Mi|Julie Andrews
+movies|2016|How Far I'll Go|Auli'i Cravalho
+movies|2021|We Don't Talk About Bruno|Carolina Gaitán
+movies|1952|Singin' in the Rain|Gene Kelly
+movies|1939|Over the Rainbow|Judy Garland
+movies|1961|Moon River|Henry Mancini
+movies|1984|Ghostbusters|Ray Parker Jr.
+movies|1984|Footloose|Kenny Loggins
+movies|1986|Danger Zone|Kenny Loggins
+movies|1987|(I've Had) The Time of My Life|Bill Medley
+movies|1983|Flashdance... What a Feeling|Irene Cara
+movies|1980|Fame|Irene Cara
+movies|1978|You're the One That I Want|John Travolta
+movies|1978|Summer Nights|John Travolta
+movies|1997|My Heart Will Go On|Céline Dion
+movies|1976|Gonna Fly Now|Bill Conti
+movies|1977|Star Wars (Main Title)|John Williams
+movies|1980|The Imperial March|John Williams
+movies|1981|Raiders March|John Williams
+movies|1993|Theme from Jurassic Park|John Williams
+movies|2001|Hedwig's Theme|John Williams
+movies|1978|Theme from Superman|John Williams
+movies|1967|Mission: Impossible Theme|Lalo Schifrin
+movies|1962|James Bond Theme|John Barry
+movies|1963|The Pink Panther Theme|Henry Mancini
+movies|2003|He's a Pirate|Klaus Badelt
+movies|1966|The Good, the Bad and the Ugly|Ennio Morricone
+movies|2011|Game of Thrones (Main Title)|Ramin Djawadi
+movies|1984|Axel F|Harold Faltermeyer
+movies|1981|Chariots of Fire|Vangelis
+movies|2012|Skyfall|Adele
+movies|1985|The Power of Love|Huey Lewis & The News
+movies|1986|Take My Breath Away|Berlin
+movies|1997|Men in Black|Will Smith
+movies|1995|Gangsta's Paradise|Coolio
+movies|1995|I'll Be There for You|The Rembrandts
+movies|2016|Baby Shark|Pinkfong
+movies|2014|Everything Is Awesome|Tegan and Sara
+movies|1964|The Addams Family Theme|Vic Mizzy
+movies|1985|Don't You (Forget About Me)|Simple Minds
+movies|2016|City of Stars|Ryan Gosling
+movies|2017|This Is Me|Keala Settle
+movies|1972|Speak Softly Love|Andy Williams
+movies|1961|The Lion Sleeps Tonight|The Tokens

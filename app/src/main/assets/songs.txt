@@ -1,0 +1,423 @@
+pop|1968|116348632|Hey Jude|The Beatles
+pop|1966|116348724|Yellow Submarine|The Beatles
+pop|1970|116348656|Let It Be|The Beatles
+pop|1965|116348612|Yesterday|The Beatles
+pop|1963|116348340|Twist and Shout|The Beatles
+pop|1976|884025|Dancing Queen|ABBA
+pop|1975|884030|Mamma Mia|ABBA
+pop|1974|76376889|Waterloo|ABBA
+pop|1979|884041|Gimme! Gimme! Gimme!|ABBA
+pop|1977|139138743|Stayin' Alive|Bee Gees
+pop|1971|7193834|Imagine|John Lennon
+pop|1969|70835066|My Way|Frank Sinatra
+pop|1961|551383|Can't Help Falling in Love|Elvis Presley
+pop|1957|6596867|Jailhouse Rock|Elvis Presley
+pop|1956|104952372|Love Me Tender|Elvis Presley
+pop|1978|975366|I Will Survive|Gloria Gaynor
+pop|1964|2468570|The Sound of Silence|Simon & Garfunkel
+pop|1968|16148946|Mrs. Robinson|Simon & Garfunkel
+pop|1967|906625|What a Wonderful World|Louis Armstrong
+pop|1961|136710424|Stand by Me|Ben E. King
+pop|1967|904732|Respect|Aretha Franklin
+pop|1965|598055772|I Got You (I Feel Good)|James Brown
+pop|1969|145434430|Sweet Caroline|Neil Diamond
+pop|1969|107465566|Space Oddity|David Bowie
+pop|1970|880181|Your Song|Elton John
+pop|1972|1144863|Rocket Man|Elton John
+pop|1976|364951|Daddy Cool|Boney M.
+pop|1978|968798|Rivers of Babylon|Boney M.
+pop|1978|487484142|September|Earth, Wind & Fire
+pop|1972|596034702|Superstition|Stevie Wonder
+pop|1984|538709362|I Just Called to Say I Love You|Stevie Wonder
+pop|1974|1583148|No Woman, No Cry|Bob Marley
+pop|1977|530300641|Three Little Birds|Bob Marley
+pop|1963|75768709|Blowin' in the Wind|Bob Dylan
+pop|1961|62882810|Hit the Road Jack|Ray Charles
+pop|1965|885544|Unchained Melody|The Righteous Brothers
+pop|1964|78033230|Oh, Pretty Woman|Roy Orbison
+pop|1973|14615242|Killing Me Softly with His Song|Roberta Flack
+pop|1961|64638141|Let's Twist Again|Chubby Checker
+pop|1954|1749949|Rock Around the Clock|Bill Haley
+pop|1982|4603408|Billie Jean|Michael Jackson
+pop|1982|555639|Thriller|Michael Jackson
+pop|1982|4763165|Beat It|Michael Jackson
+pop|1984|678336|Like a Virgin|Madonna
+pop|1986|678372|La Isla Bonita|Madonna
+pop|1985|664107|Take On Me|a-ha
+pop|1983|72194071|Girls Just Want to Have Fun|Cyndi Lauper
+pop|1984|15194531|Wake Me Up Before You Go-Go|Wham!
+pop|1984|1036586|Last Christmas|Wham!
+pop|1984|14525086|Careless Whisper|George Michael
+pop|1983|561836|Sweet Dreams (Are Made of This)|Eurythmics
+pop|1983|2525864|Every Breath You Take|The Police
+pop|1987|75981528|I Wanna Dance with Somebody|Whitney Houston
+pop|1992|7675403|I Will Always Love You|Whitney Houston
+pop|1987|14408104|Never Gonna Give You Up|Rick Astley
+pop|1982|1079668|Africa|Toto
+pop|1983|532349|Total Eclipse of the Heart|Bonnie Tyler
+pop|1996|3133738|Wannabe|Spice Girls
+pop|1998|540175|...Baby One More Time|Britney Spears
+pop|1999|13141170|I Want It That Way|Backstreet Boys
+pop|1997|15608663|Everybody (Backstreet's Back)|Backstreet Boys
+pop|1997|1115044|Barbie Girl|Aqua
+pop|1993|3786149242|What Is Love|Haddaway
+pop|1992|3785942552|Rhythm Is a Dancer|Snap!
+pop|1993|3413806581|The Rhythm of the Night|Corona
+pop|1998|89629717|Blue (Da Ba Dee)|Eiffel 65
+pop|1998|786717|Believe|Cher
+pop|1997|992131|Torn|Natalie Imbruglia
+pop|1999|434625962|Mambo No. 5|Lou Bega
+pop|1994|62710442|All I Want for Christmas Is You|Mariah Carey
+pop|1990|2397026|Ice Ice Baby|Vanilla Ice
+pop|1990|3136389|U Can't Touch This|MC Hammer
+pop|1983|3152791|Karma Chameleon|Culture Club
+pop|1981|1173622|Tainted Love|Soft Cell
+pop|1990|68515055|Enjoy the Silence|Depeche Mode
+pop|1984|698274|Forever Young|Alphaville
+pop|1996|6907156|Freed from Desire|Gala
+pop|1994|99360002|Scatman (Ski-Ba-Bop-Ba-Dop-Bop)|Scatman John
+pop|1996|3843390581|Coco Jamboo|Mr. President
+pop|1994|73188249|Saturday Night|Whigfield
+pop|1995|24246391|Don't Speak|No Doubt
+pop|1983|1025659|Uptown Girl|Billy Joel
+pop|1985|3166724|Walking on Sunshine|Katrina & The Waves
+pop|2003|609244|Crazy in Love|Beyoncé
+pop|2008|2485118|Single Ladies (Put a Ring on It)|Beyoncé
+pop|2003|15391618|Toxic|Britney Spears
+pop|2000|13142617|Oops!... I Did It Again|Britney Spears
+pop|2001|3098100|Can't Get You Out of My Head|Kylie Minogue
+pop|2007|925106|Umbrella|Rihanna
+pop|2012|60978718|Diamonds|Rihanna
+pop|2008|2603558|Poker Face|Lady Gaga
+pop|2009|4601933|Bad Romance|Lady Gaga
+pop|2010|8086126|Rolling in the Deep|Adele
+pop|2011|8086136|Someone Like You|Adele
+pop|2015|138545995|Hello|Adele
+pop|2010|17135111|Firework|Katy Perry
+pop|2013|71645431|Roar|Katy Perry
+pop|2008|3169161|I Kissed a Girl|Katy Perry
+pop|2008|3160142|Hot N Cold|Katy Perry
+pop|2013|701326562|Happy|Pharrell Williams
+pop|2013|67238735|Get Lucky|Daft Punk
+pop|2014|92734438|Uptown Funk|Mark Ronson
+pop|2017|139470659|Shape of You|Ed Sheeran
+pop|2017|142986206|Perfect|Ed Sheeran
+pop|2014|79875064|Thinking Out Loud|Ed Sheeran
+pop|2014|89077555|Shake It Off|Taylor Swift
+pop|2014|89077547|Blank Space|Taylor Swift
+pop|2022|1976903157|Anti-Hero|Taylor Swift
+pop|2019|655095912|bad guy|Billie Eilish
+pop|2019|908604612|Blinding Lights|The Weeknd
+pop|2019|739870792|Dance Monkey|Tones and I
+pop|2020|1124841682|Levitating|Dua Lipa
+pop|2019|793163542|Don't Start Now|Dua Lipa
+pop|2022|1703487577|As It Was|Harry Styles
+pop|2019|830336922|Watermelon Sugar|Harry Styles
+pop|2023|2105158337|Flowers|Miley Cyrus
+pop|2013|71137166|Wrecking Ball|Miley Cyrus
+pop|2011|17826508|Call Me Maybe|Carly Rae Jepsen
+pop|2012|60726278|Gangnam Style|PSY
+pop|2011|14993990|Somebody That I Used to Know|Gotye
+pop|2003|628266|Hey Ya!|OutKast
+pop|2006|2794160|Crazy|Gnarls Barkley
+pop|2009|4619466|I Gotta Feeling|Black Eyed Peas
+pop|2003|1697351967|Where Is the Love?|Black Eyed Peas
+pop|2011|12724819|Moves Like Jagger|Maroon 5
+pop|2011|62847142|Titanium|David Guetta
+pop|2013|70266756|Wake Me Up|Avicii
+pop|2013|78527795|Counting Stars|OneRepublic
+pop|2012|63510358|Radioactive|Imagine Dragons
+pop|2017|528330441|Believer|Imagine Dragons
+pop|2014|111780376|Stay with Me|Sam Smith
+pop|2014|79587580|Chandelier|Sia
+pop|2016|118195184|Cheap Thrills|Sia
+pop|2017|447098092|Havana|Camila Cabello
+pop|2019|699056262|Old Town Road|Lil Nas X
+pop|2002|1109731|Lose Yourself|Eminem
+pop|2003|1141668|In da Club|50 Cent
+pop|2004|13783449|Yeah!|Usher
+pop|2002|15587465|Complicated|Avril Lavigne
+pop|2002|15587466|Sk8er Boi|Avril Lavigne
+pop|2005|679217|Hung Up|Madonna
+pop|2006|2176852|Rehab|Amy Winehouse
+pop|2007|7923756|Valerie|Mark Ronson
+pop|2005|3106505|Fix You|Coldplay
+pop|2006|1184425|Chasing Cars|Snow Patrol
+pop|2013|70079770|All of Me|John Legend
+pop|2010|5606967|Baby|Justin Bieber
+pop|2015|112662366|Sorry|Justin Bieber
+pop|2016|124237488|Can't Stop the Feeling!|Justin Timberlake
+pop|2002|969494|Cry Me a River|Justin Timberlake
+pop|2024|2743578151|Espresso|Sabrina Carpenter
+pop|2018|561856742|Shallow|Lady Gaga
+pop|2007|365067|Bleeding Love|Leona Lewis
+pop|2020|1564465082|Dynamite|BTS
+rock|1965|7677778|(I Can't Get No) Satisfaction|The Rolling Stones
+rock|1966|7818900|Paint It, Black|The Rolling Stones
+rock|1976|426703682|Hotel California|Eagles
+rock|1975|4091937401|Bohemian Rhapsody|Queen
+rock|1977|4092312801|We Will Rock You|Queen
+rock|1977|4092339021|We Are the Champions|Queen
+rock|1980|4092324041|Another One Bites the Dust|Queen
+rock|1978|4092329741|Don't Stop Me Now|Queen
+rock|1982|576431|Eye of the Tiger|Survivor
+rock|1986|858371|The Final Countdown|Europe
+rock|1986|538660022|Livin' on a Prayer|Bon Jovi
+rock|2000|577487252|It's My Life|Bon Jovi
+rock|1981|625643|Don't Stop Believin'|Journey
+rock|1995|985745702|Wonderwall|Oasis
+rock|1994|952788|Zombie|The Cranberries
+rock|1991|136334560|Losing My Religion|R.E.M.
+rock|1987|912486|With or Without You|U2
+rock|1983|1579265|Sunday Bloody Sunday|U2
+rock|1972|60840057|Smoke on the Water|Deep Purple
+rock|1971|88003859|Stairway to Heaven|Led Zeppelin
+rock|1969|78671026|Whole Lotta Love|Led Zeppelin
+rock|1979|92719900|Highway to Hell|AC/DC
+rock|1980|92720046|Back in Black|AC/DC
+rock|1990|92720102|Thunderstruck|AC/DC
+rock|1987|518458172|Sweet Child O' Mine|Guns N' Roses
+rock|1987|518458142|Paradise City|Guns N' Roses
+rock|1991|1169683|November Rain|Guns N' Roses
+rock|1990|505510232|Knockin' on Heaven's Door|Guns N' Roses
+rock|1991|13791930|Smells Like Teen Spirit|Nirvana
+rock|1991|13791932|Come As You Are|Nirvana
+rock|1991|1483825212|Enter Sandman|Metallica
+rock|1991|1483825282|Nothing Else Matters|Metallica
+rock|2003|1153182282|Seven Nation Army|The White Stripes
+rock|1968|540202122|Born to Be Wild|Steppenwolf
+rock|1974|24949681|Sweet Home Alabama|Lynyrd Skynyrd
+rock|1985|2514681|Money for Nothing|Dire Straits
+rock|1978|2263033|Sultans of Swing|Dire Straits
+rock|1990|927900|Wind of Change|Scorpions
+rock|1981|3795205892|I Love Rock 'N Roll|Joan Jett
+rock|1982|69962764|Should I Stay or Should I Go|The Clash
+rock|1997|3102130|Song 2|Blur
+rock|1992|138547415|Creep|Radiohead
+rock|1991|785176|Under the Bridge|Red Hot Chili Peppers
+rock|1999|725274|Californication|Red Hot Chili Peppers
+rock|1994|678044|Basket Case|Green Day
+rock|2004|6611231|Boulevard of Broken Dreams|Green Day
+rock|2000|676183|In the End|Linkin Park
+rock|2003|677232|Numb|Linkin Park
+rock|2003|953097|Mr. Brightside|The Killers
+rock|2004|4315684|Take Me Out|Franz Ferdinand
+rock|2003|80274512|Bring Me to Life|Evanescence
+rock|1984|97098410|Jump|Van Halen
+rock|1998|624823|I Don't Want to Miss a Thing|Aerosmith
+rock|1984|15586213|Born in the U.S.A.|Bruce Springsteen
+rock|1975|116914042|Wish You Were Here|Pink Floyd
+rock|1979|116914094|Another Brick in the Wall, Pt. 2|Pink Floyd
+rock|1970|3788156052|Paranoid|Black Sabbath
+rock|1967|3614129|Light My Fire|The Doors
+rock|1970|883644|Have You Ever Seen the Rain|Creedence Clearwater Revival
+rock|2008|3157972|Viva la Vida|Coldplay
+rock|2000|3128096|Yellow|Coldplay
+rock|2008|15531170|Sex on Fire|Kings of Leon
+rock|1964|2319655705|You Really Got Me|The Kinks
+pt|1986|4155374|A Minha Casinha|Xutos & Pontapés
+pt|1987|401488832|Não Sou o Único|Xutos & Pontapés
+pt|1987|4155391|Contentores|Xutos & Pontapés
+pt|1985|90530813|Homem do Leme|Xutos & Pontapés
+pt|1987|802293192|Circo de Feras|Xutos & Pontapés
+pt|1988|4155364|À Minha Maneira|Xutos & Pontapés
+pt|1980|71652446|Chico Fininho|Rui Veloso
+pt|1986|3127586|Porto Sentido|Rui Veloso
+pt|1990|64787280|Não Há Estrelas no Céu|Rui Veloso
+pt|1986|3127579|Porto Côvo|Rui Veloso
+pt|1980|3247467911|Cavalos de Corrida|UHF
+pt|1981|1296667582|Rua do Carmo|UHF
+pt|1985|3475498|Dunas|GNR
+pt|1986|62000737|Efectivamente|GNR
+pt|1992|3114259|Pronúncia do Norte|GNR
+pt|1987|18111702|Sete Mares|Sétima Legião
+pt|1981|4154874|Chiclete|Táxi
+pt|1982|4154917|Amor|Heróis do Mar
+pt|1983|4160571|Paixão|Heróis do Mar
+pt|2001|15441221|Ó Gente da Minha Terra|Mariza
+pt|2001|15441219|Chuva|Mariza
+pt|1953|1335393|Uma Casa Portuguesa|Amália Rodrigues
+pt|1962|110154658|Estranha Forma de Vida|Amália Rodrigues
+pt|1971|1448367042|Grândola, Vila Morena|José Afonso
+pt|1974|634875702|E Depois do Adeus|Paulo de Carvalho
+pt|2017|1001004212|Amar pelos Dois|Salvador Sobral
+pt|1989|1784842257|Conquistador|Da Vinci
+pt|1981|1296817102|Playback|Carlos Paião
+pt|1981|1296817112|Pó de Arroz|Carlos Paião
+pt|1984|29071161|Cinderela|Carlos Paião
+pt|2000|1393299352|A Garagem da Vizinha|Quim Barreiros
+pt|2004|1674390377|A Cabritinha|Quim Barreiros
+pt|1986|1393299162|Bacalhau à Portuguesa|Quim Barreiros
+pt|1997|3354793|Haja o Que Houver|Madredeus
+pt|1990|3354116|O Pastor|Madredeus
+pt|1993|4271812382|Canção do Mar|Dulce Pontes
+pt|1999|4160417|Ouvi Dizer|Ornatos Violeta
+pt|1994|3370005|Loucos de Lisboa|Ala dos Namorados
+pt|1992|1042382|Jardins Proibidos|Paulo Gonzo
+pt|1995|2166987|Sei-te de Cor|Paulo Gonzo
+pt|2003|119437734|Carta|Toranja
+pt|1994|2542363|Tudo o Que Eu Te Dou|Pedro Abrunhosa
+pt|1996|1148283352|Se Eu Fosse um Dia o Teu Olhar|Pedro Abrunhosa
+pt|2013|72568480|Para os Braços da Minha Mãe|Pedro Abrunhosa
+pt|1995|2561981702|Sou Como um Rio|Delfins
+pt|1987|1590239682|Aquele Inverno|Delfins
+pt|1991|21720181|Nasce Selvagem|Resistência
+pt|1996|2245243|Não Voltarei a Ser Fiel|Santos e Pecadores
+pt|1982|4685383|Bem Bom|Doce
+pt|1980|4679943|Amanhã de Manhã|Doce
+pt|1980|1296733622|Eu Tenho Dois Amores|Marco Paulo
+pt|1991|3175279651|Maravilhoso Coração|Marco Paulo
+pt|1979|1296774282|Sobe, Sobe, Balão Sobe|Manuela Bravo
+pt|1983|1296836312|O Corpo É Que Paga|António Variações
+pt|1984|3384927|Canção de Engate|António Variações
+pt|1983|1296836392|Estou Além|António Variações
+pt|1996|3291834|Postal dos Correios|Rio Grande
+pt|1997|1957965|Baile de Verão|José Malhoa
+pt|1985|3513283|Deixa-me Rir|Jorge Palma
+pt|2007|3513540|Encosta-te a Mim|Jorge Palma
+pt|1989|4155168|Frágil|Jorge Palma
+pt|1975|3215547|Menina Estás à Janela|Vitorino
+pt|2019|630444342|Telemóveis|Conan Osíris
+pt|2012|427248072|Desfado|Ana Moura
+pt|2015|427248002|Dia de Folga|Ana Moura
+pt|1997|3420713|Problema de Expressão|Clã
+pt|2008|1357331|Fado Toninho|Deolinda
+pt|2010|15673692|Um Contra o Outro|Deolinda
+pt|2004|3490688|Maria Albertina|Humanos
+pt|2004|3490685|Muda de Vida|Humanos
+pt|2004|3490684|Quero É Viver|Humanos
+pt|2011|1296879862|Rosa Sangue|Amor Electro
+pt|2011|1296879782|A Máquina (Acordou)|Amor Electro
+pt|1976|4229599|Lisboa Menina e Moça|Carlos do Carmo
+pt|2010|3282725381|Anda Comigo Ver os Aviões|Os Azeitonas
+pt|2007|3450984971|Quem És Tu Miúda|Os Azeitonas
+pt|2014|101496436|Às Vezes|D.A.M.A
+pt|2014|78371212|Balada do Desajeitado|D.A.M.A
+pt|2011|2266742737|Ai Se Eu Te Pego|Michel Teló
+pt|1962|10968178|Garota de Ipanema|Antônio Carlos Jobim
+pt|1966|1184182|Mas Que Nada|Sergio Mendes
+pt|1983|71561407|Aquarela|Toquinho
+pt|2010|682065142|Vem Dançar Kuduro|Lucenzo
+pt|2012|2335768215|Não Me Toca|Anselmo Ralph
+pt|2012|3223312311|Primavera|The Gift
+pt|2009|5663114|Dá-me um Abraço|Miguel Gameiro
+pt|2010|3266711101|O Amor É Mágico|Expensive Soul
+pt|1983|67283868|Perdidamente|Trovante
+pt|1987|290208472|125 Azul|Trovante
+pt|1987|490668812|Timor|Trovante
+pt|1993|16483169|Feiticeira|Luís Represas
+pt|1989|4030915411|Lambada|Kaoma
+latin|2017|623698142|Despacito|Luis Fonsi
+latin|2014|765859072|Bailando|Enrique Iglesias
+latin|1998|2279352|Bailamos|Enrique Iglesias
+latin|1958|104816990|La Bamba|Ritchie Valens
+latin|2004|1155001|La Camisa Negra|Juanes
+latin|2002|1098747|A Dios le Pido|Juanes
+latin|2010|68473089|Waka Waka (This Time for Africa)|Shakira
+latin|2006|88897841|Hips Don't Lie|Shakira
+latin|2001|15211178|Whenever, Wherever|Shakira
+latin|2005|484274992|La Tortura|Shakira
+latin|2004|3165861441|Gasolina|Daddy Yankee
+latin|2019|619949882|Con Calma|Daddy Yankee
+latin|1987|958647812|Bamboléo|Gipsy Kings
+latin|1989|958716372|Volare|Gipsy Kings
+latin|1967|98373878|Guantanamera|Celia Cruz
+latin|1998|429989292|La Vida Es un Carnaval|Celia Cruz
+latin|1970|15437788|Oye Como Va|Santana
+latin|1999|15437791|Corazón Espinado|Santana
+latin|2013|68771815|Vivir Mi Vida|Marc Anthony
+latin|1998|13211608|Suavemente|Elvis Crespo
+latin|2002|578032122|Aserejé|Las Ketchup
+latin|2000|3297621211|La Bomba|King Africa
+latin|1999|13704591|Livin' la Vida Loca|Ricky Martin
+latin|1998|15215306|La Copa de la Vida|Ricky Martin
+latin|1995|13704581|María|Ricky Martin
+latin|1993|990761|Macarena|Los Del Rio
+latin|1973|836458|Eres Tú|Mocedades
+latin|1974|10114381|Porque Te Vas|Jeanette
+latin|1983|383445301|Vamos a la Playa|Righeira
+latin|1998|71590745|Clandestino|Manu Chao
+latin|2001|71608366|Me Gustas Tú|Manu Chao
+latin|1997|3750650202|Chan Chan|Buena Vista Social Club
+latin|1985|1016626|Conga|Gloria Estefan
+latin|1986|3786211662|Hijo de la Luna|Mecano
+latin|1990|3113250|Entre Dos Tierras|Héroes del Silencio
+latin|1996|3092625|La Flaca|Jarabe de Palo
+latin|2001|13207310|Color Esperanza|Diego Torres
+latin|2017|376989861|Mi Gente|J Balvin
+latin|2018|716383912|Taki Taki|DJ Snake
+latin|2021|1411181832|Pepas|Farruko
+latin|2017|142748736|Súbeme la Radio|Enrique Iglesias
+latin|2017|493108632|Felices los 4|Maluma
+latin|2016|1096588622|Sofia|Alvaro Soler
+latin|2015|1096588662|El Mismo Sol|Alvaro Soler
+latin|2016|420364332|La Bicicleta|Carlos Vives
+latin|2006|15604767|Limón y Sal|Julieta Venegas
+latin|1990|3862759|Rayando el Sol|Maná
+latin|1991|67941578|Bailar Pegados|Sergio Dalma
+latin|1986|3370926|A Quién Le Importa|Alaska y Dinarama
+latin|1985|14932729|Devuélveme a Mi Chica|Hombres G
+latin|2022|1741494317|Tití Me Preguntó|Bad Bunny
+latin|2022|1841999507|Despechá|Rosalía
+latin|1997|3868999|Bésame Mucho|Luis Miguel
+latin|1958|3095163|Quizás, Quizás, Quizás|Nat King Cole
+latin|1996|3909953|El Talismán|Rosana
+latin|1971|970057|Mediterráneo|Joan Manuel Serrat
+latin|1972|2270585|Un Beso y una Flor|Nino Bravo
+latin|1972|2270596|Libre|Nino Bravo
+latin|1978|1045123|Vivir Así Es Morir de Amor|Camilo Sesto
+latin|1973|11914110|Y Viva España|Manolo Escobar
+movies|2013|72371930|Let It Go|Idina Menzel
+movies|1994|24307621|Hakuna Matata|Nathan Lane
+movies|1994|24307571|Circle of Life|Carmen Twillie
+movies|1994|3117869|Can You Feel the Love Tonight|Elton John
+movies|1989|145187392|Under the Sea|Samuel E. Wright
+movies|1992|1030914|A Whole New World|Peabo Bryson
+movies|1991|1016712|Beauty and the Beast|Céline Dion
+movies|1995|696962792|You've Got a Friend in Me|Randy Newman
+movies|1967|130320338|The Bare Necessities|Phil Harris
+movies|1964|3118718|Supercalifragilisticexpialidocious|Julie Andrews
+movies|1965|1217345832|Do-Re-Mi|Julie Andrews
+movies|2016|136349848|How Far I'll Go|Auli'i Cravalho
+movies|2021|1550821762|We Don't Talk About Bruno|Carolina Gaitán
+movies|1952|1590291672|Singin' in the Rain|Gene Kelly
+movies|1939|523060|Over the Rainbow|Judy Garland
+movies|1961|633815|Moon River|Henry Mancini
+movies|1984|969252|Ghostbusters|Ray Parker Jr.
+movies|1984|134012978|Footloose|Kenny Loggins
+movies|1986|7675051|Danger Zone|Kenny Loggins
+movies|1987|2847445|(I've Had) The Time of My Life|Bill Medley
+movies|1983|3413905571|Flashdance... What a Feeling|Irene Cara
+movies|1980|647797132|Fame|Irene Cara
+movies|1978|781563062|You're the One That I Want|John Travolta
+movies|1978|781563042|Summer Nights|John Travolta
+movies|1997|14552280|My Heart Will Go On|Céline Dion
+movies|1976|99127208|Gonna Fly Now|Bill Conti
+movies|1977|119874636|Star Wars (Main Title)|John Williams
+movies|1980|119058714|The Imperial March|John Williams
+movies|1981|518473892|Raiders March|John Williams
+movies|1993|2296192|Theme from Jurassic Park|John Williams
+movies|2001|661779|Hedwig's Theme|John Williams
+movies|1978|3579856|Theme from Superman|John Williams
+movies|1967|876476|Mission: Impossible Theme|Lalo Schifrin
+movies|1962|3200573|James Bond Theme|John Barry
+movies|1963|13163276|The Pink Panther Theme|Henry Mancini
+movies|2003|3117931|He's a Pirate|Klaus Badelt
+movies|1966|3089012|The Good, the Bad and the Ugly|Ennio Morricone
+movies|2011|117729466|Game of Thrones (Main Title)|Ramin Djawadi
+movies|1984|80538212|Axel F|Harold Faltermeyer
+movies|1981|41319291|Chariots of Fire|Vangelis
+movies|2012|82715364|Skyfall|Adele
+movies|1985|3116046|The Power of Love|Huey Lewis & The News
+movies|1986|7675055|Take My Breath Away|Berlin
+movies|1997|626417|Men in Black|Will Smith
+movies|1995|1584416372|Gangsta's Paradise|Coolio
+movies|1995|6161511|I'll Be There for You|The Rembrandts
+movies|2016|442041452|Baby Shark|Pinkfong
+movies|2014|647445312|Everything Is Awesome|Tegan and Sara
+movies|1964|10395828|The Addams Family Theme|Vic Mizzy
+movies|1985|3045268991|Don't You (Forget About Me)|Simple Minds
+movies|2016|137727927|City of Stars|Ryan Gosling
+movies|2017|435175512|This Is Me|Keala Settle
+movies|1972|968472442|Speak Softly Love|Andy Williams
+movies|1961|13157911|The Lion Sleeps Tonight|The Tokens

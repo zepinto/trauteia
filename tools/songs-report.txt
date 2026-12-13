@@ -1,0 +1,7 @@
+OTHER pop | Y.M.C.A. | Village People  ->  Y.M.C.A. | Navy Gravy (id 12379258, not used)
+ok    pop | Valerie | Mark Ronson  ->  Valerie (feat. Amy Winehouse) (Version Revisited) | Mark Ronson
+MISS  pt | Anel de Rubi | Rui Veloso
+MISS  pt | Cheira Bem, Cheira a Lisboa | Amália Rodrigues
+MISS  pt | Um Lugar ao Sol | Delfins
+MISS  pt | Chamar a Música | Sara Tavares
+OTHER latin | Danza Kuduro | Don Omar  ->  Danza Kuduro (Original Mix) | Don Lore V (id 61167343, not used)
